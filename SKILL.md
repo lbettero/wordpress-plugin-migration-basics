@@ -1,16 +1,23 @@
 ---
 name: wordpress-plugin-migration-basics
-description: Plan and verify WordPress plugin upgrades that affect API contracts, runtime requirements or persistent data.
+description: Planeja e verifica atualizações de plugins WordPress que afetam contratos de API, requisitos de execução ou dados persistentes.
+metadata:
+  version: "1.0.0"
 ---
 
-# WordPress Plugin Migration Basics
+# Fundamentos de migração de plugins WordPress
 
-1. Identify supported source versions, target requirements and public contracts to preserve. Read the actual plugin metadata and locate the code that runs when an active installation updates.
-2. Trace the data owned by the plugin. Define the expected state after upgrade and the recovery steps before changing persistent data.
-3. Apply migrations through the active update path. Make each step safe to repeat and record completion only after checking its effect. Preserve site or network scope.
-4. Compare a clean install with each distinct supported upgrade path using synthetic data. Verify contracts, reruns and recovery from interruption where applicable.
-5. Report tested paths, missing coverage and recovery instructions. Explain separately how to roll back code and how to restore data.
+1. Identifique as versões de origem suportadas, os requisitos de destino e os contratos públicos a preservar. Leia os metadados do plugin e localize o código executado quando uma instalação ativa é atualizada.
+2. Rastreie os dados do plugin. Defina o estado esperado após a atualização e os passos de recuperação antes de alterar dados persistentes.
+3. Aplique as migrações pelo fluxo de atualização do plugin ativo. Permita repetir cada etapa com segurança e registre sua conclusão após conferir o efeito. Preserve o escopo do site ou da rede.
+4. Compare uma instalação limpa com cada caminho distinto de atualização suportado, usando dados fictícios. Verifique contratos, reexecução e recuperação de interrupções quando aplicável.
+5. Registre os caminhos testados, as lacunas de cobertura e as instruções de recuperação. Explique separadamente como reverter o código e restaurar os dados.
 
-## Example
+## Exemplo
 
-For a settings-key rename, populate the old key, update the active plugin and verify the same setting through the UI. Rerun the migration and verify that a newer value remains intact.
+Ao renomear uma chave de configuração, preencha a chave antiga, atualize o plugin ativo e verifique a mesma configuração pela interface. Rode a migração de novo e confirme que um valor mais recente é preservado.
+
+## Autoria e fontes
+
+- Autoria e adaptação: Lívia Bettero (Voxiferum), conforme o [README](README.md). A edição básica deriva da skill WordPress Plugin Migration, da HumanitasTech, identificada no mesmo arquivo.
+- O [padrão editorial](https://github.com/lbettero/padronizar-skills/tree/v1.0.1) orientou esta revisão, preparada com o Codex.
